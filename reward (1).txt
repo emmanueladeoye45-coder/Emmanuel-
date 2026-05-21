@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
+<meta name="theme-color" content="#e11d2e"/>
+<title>Claim Your $500 Reward</title>
+<meta name="description" content="Complete a short verification to claim your $500 reward gift card."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  :root{
+    --bg:#ffffff;--surface:#fafafa;--border:#ececec;--text:#0f0f10;
+    --muted:#6b7280;--brand:#e11d2e;--brand-dark:#b91524;--brand-soft:#fef2f2;
+    --success:#16a34a;
+  }
+  html{-webkit-text-size-adjust:100%;touch-action:manipulation}
+  body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);min-height:100dvh;-webkit-font-smoothing:antialiased;line-height:1.5;overscroll-behavior-y:none}
+  .page{max-width:480px;margin:0 auto;padding:1.25rem 1rem 2.5rem}
+
+  .header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.25rem}
+  .logo{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700;letter-spacing:-.01em;color:var(--brand)}
+  .logo img{height:28px;width:28px;display:block}
+  .status{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+  .status-dot{width:7px;height:7px;border-radius:50%;background:var(--success);animation:pulse 2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+
+  .hero{margin-bottom:1.25rem}
+  .eyebrow{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand);background:var(--brand-soft);padding:4px 10px;border-radius:20px;margin-bottom:.75rem}
+  h1{font-size:1.75rem;line-height:1.1;letter-spacing:-.02em;font-weight:700;margin-bottom:.5rem}
+  .hero p{font-size:15px;color:var(--muted)}
+
+  .card{background:var(--brand);color:#fff;border-radius:16px;padding:1.25rem 1rem;margin-bottom:1.25rem;text-align:center}
+  .card-label{font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;opacity:.85;margin-bottom:.35rem}
+  .card-amount{font-size:2.5rem;font-weight:700;letter-spacing:-.03em;line-height:1;margin-bottom:.35rem}
+  .card-sub{font-size:13px;opacity:.9}
+
+  .steps{margin-bottom:1.25rem}
+  .steps-title{font-size:13px;font-weight:600;margin-bottom:.5rem}
+  .step{display:flex;align-items:flex-start;gap:.75rem;padding:.65rem 0;border-bottom:1px solid var(--border)}
+  .step:last-child{border-bottom:none}
+  .step-num{width:26px;height:26px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0}
+  .step-text{font-size:15px;color:#374151;padding-top:3px}
+
+  .cta{display:block;width:100%;padding:1rem;background:var(--brand);color:#fff;font:600 16px/1 'Inter',sans-serif;letter-spacing:-.01em;border:none;border-radius:12px;cursor:pointer;transition:background .15s;-webkit-appearance:none;min-height:48px;text-align:center;text-decoration:none}
+  .cta:active{background:var(--brand-dark);transform:scale(.985)}
+  .cta-note{text-align:center;font-size:12px;color:var(--muted);margin-top:.6rem}
+
+  .trust{display:flex;justify-content:center;gap:1.25rem;margin:1.5rem 0 .5rem;font-size:12px;color:var(--muted)}
+  .trust span{display:flex;align-items:center;gap:5px}
+  .trust svg{color:var(--success)}
+  .rating{text-align:center;font-size:12px;color:var(--muted)}
+  .rating-stars{color:var(--brand);letter-spacing:1px}
+
+  .faq{margin-top:2rem}
+  .faq h2{font-size:15px;font-weight:600;margin-bottom:.5rem;letter-spacing:-.01em}
+  .faq-item{border-bottom:1px solid var(--border)}
+  .faq-q{padding:1rem 0;font-size:15px;font-weight:500;color:#1f2937;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;user-select:none;min-height:48px}
+  .faq-q:active{color:var(--brand)}
+  .faq-chevron{font-size:11px;color:var(--muted);transition:transform .2s;flex-shrink:0}
+  .faq-a{font-size:14px;color:var(--muted);max-height:0;overflow:hidden;transition:max-height .25s,padding .25s}
+  .faq-item.open .faq-a{max-height:200px;padding:0 0 1rem}
+  .faq-item.open .faq-chevron{transform:rotate(180deg)}
+
+  footer{text-align:center;margin-top:2rem;font-size:11px;color:#9ca3af}
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header class="header">
+    <div class="logo">
+      <img src="https://corporate.target.com/getmedia/2167f15e-2a76-4baf-a2a4-3835c2d8f3a5/Target_Bullseye-Logo_Red.png" alt="Target logo"/>
+      <span>Target Rewards</span>
+    </div>
+    <div class="status"><span class="status-dot" aria-hidden="true"></span>Offer active</div>
+  </header>
+
+  <section class="hero">
+    <span class="eyebrow">Limited Target offer</span>
+    <h1>Claim your $500 Target gift card.</h1>
+    <p>Complete a short verification and a few partner offers to receive your Target gift card.</p>
+  </section>
+
+  <div class="card">
+    <div class="card-label">Reward value</div>
+    <div class="card-amount">$500</div>
+    <div class="card-sub">Redeemable in-store and online at Target.</div>
+  </div>
+
+  <section class="steps" aria-label="How it works">
+    <div class="steps-title">How it works</div>
+    <div class="step"><div class="step-num">1</div><div class="step-text">Enter your name and delivery address.</div></div>
+    <div class="step"><div class="step-num">2</div><div class="step-text">Complete 4–5 recommended partner offers.</div></div>
+    <div class="step"><div class="step-num">3</div><div class="step-text">Receive your reward within 2–36 hours of verification.</div></div>
+  </section>
+
+  <a class="cta" href="https://linkthem.net/aff_c?offer_id=317&aff_id=170050" role="button">Get started</a>
+  <p class="cta-note">Terms &amp; conditions apply.</p>
+
+  <div class="trust" aria-label="Trust indicators">
+    <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Verified</span>
+    <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Secure</span>
+    <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Official</span>
+  </div>
+  <p class="rating"><span class="rating-stars" aria-hidden="true">★★★★½</span> 4.5 on Trustpilot</p>
+
+  <section class="faq">
+    <h2>Frequently asked</h2>
+    <div class="faq-item"><div class="faq-q">How do I claim my reward?<span class="faq-chevron">▼</span></div><div class="faq-a">Click "Get started," submit your details, and complete the recommended offers. Your reward arrives within 2–36 hours.</div></div>
+    <div class="faq-item"><div class="faq-q">Is there any cost?<span class="faq-chevron">▼</span></div><div class="faq-a">No upfront cost. You qualify by completing a few partner offers.</div></div>
+    <div class="faq-item"><div class="faq-q">How long does delivery take?<span class="faq-chevron">▼</span></div><div class="faq-a">Most rewards are delivered within 2–36 hours after verification.</div></div>
+    <div class="faq-item"><div class="faq-q">Is my information safe?<span class="faq-chevron">▼</span></div><div class="faq-a">All data is transmitted over encrypted connections and never sold to third parties.</div></div>
+  </section>
+
+  <footer>© 2026 Rewards. All rights reserved.</footer>
+</main>
+
+<script>
+  document.querySelector('.faq').addEventListener('click',e=>{
+    const q=e.target.closest('.faq-q');if(!q)return;
+    const item=q.parentElement,open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));
+    if(!open)item.classList.add('open');
+  });
+</script>
+</body>
+</html>
